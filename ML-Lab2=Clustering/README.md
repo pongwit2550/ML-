@@ -17,7 +17,7 @@ ECG Clustering เป็นโปรเจกต์ Python ที่ใช้ K-
 | Models | k = 5 (N, S, V, F, Q) และ k = 2 (ปกติ vs ผิดปกติ) |
 | การเลือก k | Elbow method (inertia) + silhouette score, k = 2–10 (silhouette คำนวณจากการสุ่ม 5,000 การเต้น) |
 | Visualization | PCA ลดเหลือ 2 มิติ (PC1 + PC2 อธิบาย variance ได้ 69.9%) |
-| อ้างอิง | Mohammad Kachuee, Shayan Fazeli, Majid Sarrafzadeh University of California, Los Angeles (UCLA) Los Angeles, USA https://arxiv.org/pdf/1805.00794 |
+| อ้างอิงเพิ่มเติม | Mohammad Kachuee, Shayan Fazeli, Majid Sarrafzadeh University of California, Los Angeles (UCLA) Los Angeles, USA https://arxiv.org/pdf/1805.00794 |
 
 ## โครงสร้างโปรเจกต์
 
