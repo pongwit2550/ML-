@@ -49,10 +49,14 @@ ML-Lab3-Classification/
 | :---: | :---: |
 | ![Confusion Matrix](result_plot/dt_confusion_matrix.png) | ![Class Metrics](result_plot/dt_class_metrics.png) |
 
-## เครื่องมือและไลบรารีที่ใช้ (Tech Stack)
+## Tech Stack
 
-* **ภาษาโปรแกรม:** Python 3
-* **ไลบรารี:** `pandas`, `scikit-learn`, `matplotlib`
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 
 ## วิธีการติดตั้งและรันโปรเจกต์ (How to Run)
 
