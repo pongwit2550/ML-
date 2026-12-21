@@ -77,8 +77,12 @@ ML-Lab3-Classification/
    ```bash
    python dicitionTree.py
    ```
+4. **สร้างกราฟแสดงประสิทธิภาพ:**
+   ```bash
+   python plot_result.py
+   ```
 
-   ## เอกสารอ้างอิง
+## เอกสารอ้างอิง
 
 [1] Fazeli, S. (2018). *ECG Heartbeat Categorization Dataset* [Data set]. Kaggle. https://www.kaggle.com/datasets/shayanfazeli/heartbeat
 
@@ -92,7 +96,3 @@ ML-Lab3-Classification/
 
 ⭐ Research • Teaching • Innovation
 
-4. **สร้างกราฟแสดงประสิทธิภาพ:**
-   ```bash
-   python plot_result.py
-   ```
