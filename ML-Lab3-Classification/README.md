@@ -78,6 +78,20 @@ ML-Lab3-Classification/
    python dicitionTree.py
    ```
 
+   ## เอกสารอ้างอิง
+
+[1] Fazeli, S. (2018). *ECG Heartbeat Categorization Dataset* [Data set]. Kaggle. https://www.kaggle.com/datasets/shayanfazeli/heartbeat
+
+[2] Kachuee, M., Fazeli, S., & Sarrafzadeh, M. (2018). ECG heartbeat classification: A deep transferable representation. In *2018 IEEE International Conference on Healthcare Informatics (ICHI)*, pp. 443–444. arXiv:1805.00794.
+
+[3] Moody, G. B., & Mark, R. G. (2001). The impact of the MIT-BIH Arrhythmia Database. *IEEE Engineering in Medicine and Biology Magazine, 20*(3), pp. 45–50.
+
+[4] Goldberger, A. L., et al. (2000). PhysioBank, PhysioToolkit, and PhysioNet: Components of a new research resource for complex physiologic signals. *Circulation, 101*(23), pp. e215–e220.
+
+---
+
+⭐ Research • Teaching • Innovation
+
 4. **สร้างกราฟแสดงประสิทธิภาพ:**
    ```bash
    python plot_result.py
