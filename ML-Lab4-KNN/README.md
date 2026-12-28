@@ -12,7 +12,7 @@
 ├── results_plots/
 │   └── knn_confusion_matrix.png      # กราฟ Confusion Matrix แสดงผลการจำแนกแต่ละคลาส
 ├── KNN.py                            # สคริปต์สำหรับเทรนโมเดลและบันทึกผลลัพธ์
-└── loaddata.py                       #สคริปต์สำหรับเตรียมข้อมูล -> ecg_raw.csv
+└── loaddata.py                       # สคริปต์สำหรับเตรียมข้อมูล -> ecg_raw.csv
 ```
 
 ## รายละเอียดชุดข้อมูล (Dataset)
