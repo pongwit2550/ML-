@@ -80,7 +80,7 @@
 
 3. **รันโมเดลและบันทึกผลลัพธ์ `.csv`:**
    ```bash
-   python dicitionTree.py
+   python KNN.py
    ```
 
 
