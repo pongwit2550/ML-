@@ -29,7 +29,7 @@
 
 | Confusion Matrix |
 | :---: |
-| ![Confusion Matrix](result_plots/knn_confusion_matrix.png) |
+| ![Confusion Matrix](./result_plots/knn_confusion_matrix.png) |
 
 
 ## การตั้งค่าโมเดล (Model Configuration)
