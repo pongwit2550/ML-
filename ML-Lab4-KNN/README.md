@@ -9,8 +9,10 @@
 │   ├── ecg_raw.csv                   # ข้อมูลคลื่นหัวใจนำเข้า (Features x0..xn และ class_id)
 │   ├── knn_predictions.csv           # ผลเปรียบเทียบค่าจริงกับค่าทำนายรายตัวอย่าง
 │   ├── knn_classification_report.csv # ตารางสรุปค่า Precision, Recall และ F1-Score
+├── results_plots/
 │   └── knn_confusion_matrix.png      # กราฟ Confusion Matrix แสดงผลการจำแนกแต่ละคลาส
-└── train_knn.py                      # สคริปต์สำหรับเตรียมข้อมูล เทรนโมเดล และบันทึกผลลัพธ์
+├── KNN.py                            # สคริปต์สำหรับเทรนโมเดลและบันทึกผลลัพธ์
+└── loaddata.py                       #สคริปต์สำหรับเตรียมข้อมูล -> ecg_raw.csv
 ```
 
 ## รายละเอียดชุดข้อมูล (Dataset)
@@ -25,22 +27,10 @@
 | **3** | Fusion beat (F) | 128 |
 | **4** | Unknown / Paced beat (Q) | 1,286 |
 
-| Confusion Matrix | กราฟเปรียบเทียบตัวชี้วัดรายคลาส |
-| :---: | :---: |
-| ![Confusion Matrix](result_plot/knn_confusion_matrix.png) |
+| Confusion Matrix |
+| :---: |
+| ![Confusion Matrix](result_plots/knn_confusion_matrix.png) |
 
-## การติดตั้งและการใช้งาน
-
-### 1. ติดตั้งไลบรารีที่จำเป็น
-```bash
-pip install pandas scikit-learn matplotlib seaborn
-```
-
-### 2. การรันสคริปต์
-วางไฟล์ข้อมูล `ecg_raw.csv` ไว้ในโฟลเดอร์ `results/` จากนั้นรันคำสั่ง:
-```bash
-python train_knn.py
-```
 
 ## การตั้งค่าโมเดล (Model Configuration)
 * **การแบ่งข้อมูล (Train/Test Split):** 80% Train / 20% Test (`random_state=42`, `stratify=y`)
@@ -64,10 +54,15 @@ python train_knn.py
 * **การปรับปรุงในอนาคต:** สามารถเพิ่มประสิทธิภาพการตรวจจับคลาสกลุ่มน้อยได้โดยการกำหนด `weights='distance'` ใน KNN หรือใช้เทคนิค Oversampling (เช่น SMOTE) เฉพาะในชุดข้อมูล Train
 
 
-## เครื่องมือและไลบรารีที่ใช้ (Tech Stack)
 
-* **ภาษาโปรแกรม:** Python 3
-* **ไลบรารี:** `pandas`, `scikit-learn`, `matplotlib`
+## Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 
 ## วิธีการติดตั้งและรันโปรเจกต์ (How to Run)
 
@@ -80,7 +75,6 @@ python train_knn.py
      ```bash
      pip install pandas scikit-learn matplotlib
      ```
-
 2. **เตรียมชุดข้อมูล:**
    นำไฟล์ `mitbih_train.csv` และ `mitbih_test.csv` ไปวางไว้ในโฟลเดอร์ `Dataset/`
 
@@ -89,7 +83,4 @@ python train_knn.py
    python dicitionTree.py
    ```
 
-4. **สร้างกราฟแสดงประสิทธิภาพ:**
-   ```bash
-   python plot_result.py
-   ```
+
