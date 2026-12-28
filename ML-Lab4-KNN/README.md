@@ -25,6 +25,10 @@
 | **3** | Fusion beat (F) | 128 |
 | **4** | Unknown / Paced beat (Q) | 1,286 |
 
+| Confusion Matrix | กราฟเปรียบเทียบตัวชี้วัดรายคลาส |
+| :---: | :---: |
+| ![Confusion Matrix](result/knn_confusion_matrix.png) |
+
 ## การติดตั้งและการใช้งาน
 
 ### 1. ติดตั้งไลบรารีที่จำเป็น
