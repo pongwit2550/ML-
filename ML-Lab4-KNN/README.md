@@ -27,7 +27,7 @@
 
 | Confusion Matrix | กราฟเปรียบเทียบตัวชี้วัดรายคลาส |
 | :---: | :---: |
-| ![Confusion Matrix](result/knn_confusion_matrix.png) |
+| ![Confusion Matrix](result_plot/knn_confusion_matrix.png) |
 
 ## การติดตั้งและการใช้งาน
 
